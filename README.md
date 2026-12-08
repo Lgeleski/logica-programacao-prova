@@ -8,6 +8,16 @@ Material de consulta e revisão para a prova de Lógica de Programação. Os con
 3. Tente resolver os exercícios sem olhar a solução.
 4. Revise os erros e pratique novamente.
 
+## Conteúdo ampliado
+
+- [Como programar do zero — roteiro passo a passo](00-como-programar-passo-a-passo/README.md)
+- [Fundamentos de Python](11-fundamentos-python/README.md)
+- [Algoritmos, pseudocódigo e fluxogramas](12-algoritmos-e-fluxogramas/README.md)
+- [Depuração, testes e erros comuns](13-depuracao-e-testes/README.md)
+- [Exercícios resolvidos passo a passo](14-exercicios-passo-a-passo/README.md)
+- [Folha de consulta rápida](15-referencias-rapidas/README.md)
+- [Lista extra de prática](16-lista-de-pratica/README.md)
+
 ## Etapas
 | Etapa | Conteúdo |
 |---|---|
