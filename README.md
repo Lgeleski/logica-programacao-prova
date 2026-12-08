@@ -10,6 +10,9 @@ Material de consulta e revisão para a prova de Lógica de Programação. Os con
 
 ## Conteúdo ampliado
 
+- [Guia detalhado: como construir programas passo a passo](17-guia-detalhado-como-fazer/README.md)
+- [Como estudar e executar cada exemplo Python](exemplos-python/LEIA-ME.md)
+
 - [Como programar do zero — roteiro passo a passo](00-como-programar-passo-a-passo/README.md)
 - [Fundamentos de Python](11-fundamentos-python/README.md)
 - [Algoritmos, pseudocódigo e fluxogramas](12-algoritmos-e-fluxogramas/README.md)
