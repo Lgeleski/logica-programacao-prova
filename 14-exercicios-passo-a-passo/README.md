@@ -1,124 +1,281 @@
-# Exercícios explicados passo a passo
+# Exemplos passo a passo — consulta por assunto
 
-## 1. Par ou ímpar
-**Ideia:** um número é par quando o resto da divisão por 2 é zero.
+Esta pasta reúne programas prontos e explicados. Cada exemplo mostra uma forma comum de resolver um tipo de problema. Não há lista de exercícios.
+
+## 1. Par ou ímpar — decisão e operador módulo
+
 ```python
-numero = int(input("Número: "))
+numero = int(input("Digite um número inteiro: "))
+
 if numero % 2 == 0:
-    print("Par")
+    print("O número é par.")
 else:
-    print("Ímpar")
+    print("O número é ímpar.")
 ```
-Passos: ler inteiro → calcular resto → comparar com zero → mostrar resultado.
 
-## 2. Maior de três números
+**Como funciona:** `input` recebe o valor, `int` converte para inteiro e `%` calcula o resto da divisão. Se o resto por 2 for zero, é par; caso contrário, é ímpar.
+
+## 2. Média de três notas — cálculo e classificação
+
 ```python
-a = float(input("A: "))
-b = float(input("B: "))
-c = float(input("C: "))
+nota1 = float(input("Primeira nota: "))
+nota2 = float(input("Segunda nota: "))
+nota3 = float(input("Terceira nota: "))
+
+media = (nota1 + nota2 + nota3) / 3
+
+if media >= 7:
+    situacao = "Aprovado"
+elif media >= 5:
+    situacao = "Recuperação"
+else:
+    situacao = "Reprovado"
+
+print(f"Média: {media:.2f}")
+print("Situação:", situacao)
+```
+
+**Como funciona:** recebe três notas decimais, calcula a média e verifica as condições em ordem. `:.2f` apresenta duas casas decimais.
+
+## 3. Maior de três valores — comparação
+
+```python
+a = float(input("Primeiro valor: "))
+b = float(input("Segundo valor: "))
+c = float(input("Terceiro valor: "))
+
 maior = a
 if b > maior:
     maior = b
 if c > maior:
     maior = c
-print("Maior:", maior)
-```
-Começamos supondo que A é o maior. Depois comparamos B e C com o maior atual.
 
-## 3. Média de várias notas
+print("Maior valor:", maior)
+```
+
+**Como funciona:** considera inicialmente que A é o maior. Depois compara B e C com o maior valor encontrado até aquele momento.
+
+## 4. Tabuada — repetição com for
+
 ```python
-quantidade = int(input("Quantas notas? "))
+numero = int(input("Número da tabuada: "))
+
+for multiplicador in range(1, 11):
+    resultado = numero * multiplicador
+    print(f"{numero} x {multiplicador} = {resultado}")
+```
+
+**Como funciona:** `range(1, 11)` gera de 1 até 10. A cada volta, o multiplicador muda e o cálculo é exibido.
+
+## 5. Soma de 1 até N — acumulador
+
+```python
+n = int(input("Digite N: "))
 soma = 0
-for i in range(quantidade):
-    nota = float(input(f"Nota {i + 1}: "))
-    soma += nota
-if quantidade > 0:
-    print("Média:", soma / quantidade)
-else:
-    print("Informe pelo menos uma nota.")
-```
-O acumulador começa em zero e recebe cada nota. Ao final, divide pela quantidade.
 
-## 4. Tabuada
-```python
-numero = int(input("Número: "))
-for i in range(1, 11):
-    print(f"{numero} x {i} = {numero * i}")
-```
-O for percorre 1 até 10. O limite final do range não é incluído.
+for numero in range(1, n + 1):
+    soma += numero
 
-## 5. Contagem com while
+print("Soma:", soma)
+```
+
+**Como funciona:** a variável soma começa em zero. Cada número é adicionado a ela. O `n + 1` permite incluir o próprio N no intervalo.
+
+## 6. Repetição com while — condição de parada
+
 ```python
 contador = 1
 while contador <= 5:
     print(contador)
     contador += 1
 ```
-A variável precisa ser atualizada; sem isso, a condição pode permanecer verdadeira para sempre.
 
-## 6. Fatorial
-Fatorial de 5 = 5 × 4 × 3 × 2 × 1.
-```python
-n = int(input("Número não negativo: "))
-if n < 0:
-    print("Valor inválido")
-else:
-    fatorial = 1
-    for i in range(1, n + 1):
-        fatorial *= i
-    print(fatorial)
-```
-Começa em 1 porque multiplicar por 1 não altera o resultado. O fatorial de zero é 1.
+**Como funciona:** enquanto contador for menor ou igual a cinco, o bloco executa. O incremento evita que o laço fique repetindo para sempre.
 
-## 7. Somar elementos de uma lista
+## 7. Função com retorno
+
 ```python
-valores = [4, 7, 2, 9]
-soma = 0
-for valor in valores:
-    soma += valor
-print("Soma:", soma)
+def calcular dobro(numero):
+    return numero * 2
 ```
 
-## 8. Encontrar maior valor de uma lista
-```python
-valores = [4, 7, 2, 9]
-maior = valores[0]
-for valor in valores:
-    if valor > maior:
-        maior = valor
-print("Maior:", maior)
-```
-A lista precisa ter pelo menos um elemento para acessar a posição zero.
+O nome da função não pode conter espaços. Exemplo correto e completo:
 
-## 9. Matriz 3×3 e soma
+```python
+def calcular_dobro(numero):
+    return numero * 2
+
+valor = float(input("Valor: "))
+resultado = calcular_dobro(valor)
+print("Dobro:", resultado)
+```
+
+**Como funciona:** `def` cria a função, o parâmetro recebe o valor, `return` devolve o dobro e a chamada guarda o retorno em resultado.
+
+## 8. Lista — armazenar vários valores
+
+```python
+nomes = []
+
+for i in range(3):
+    nome = input("Nome: ")
+    nomes.append(nome)
+
+print("Todos os nomes:", nomes)
+print("Primeiro nome:", nomes[0])
+print("Quantidade:", len(nomes))
+```
+
+**Como funciona:** a lista começa vazia; `append` adiciona itens ao final; índices começam em zero; `len` informa a quantidade.
+
+## 9. Dicionário — dados com chave e valor
+
+```python
+aluno = {
+    "nome": "Marina",
+    "idade": 16,
+    "nota": 8.5
+}
+
+print(aluno["nome"])
+print(aluno["nota"])
+
+aluno["nota"] = 9.0
+print(aluno)
+```
+
+**Como funciona:** cada informação é acessada por uma chave. Atribuir um novo valor a uma chave atualiza o dado.
+
+## 10. Matriz — linhas e colunas
+
 ```python
 matriz = [
     [1, 2, 3],
     [4, 5, 6],
     [7, 8, 9]
 ]
+
+for linha in matriz:
+    print(linha)
+
+print("Elemento da primeira linha e segunda coluna:", matriz[0][1])
+```
+
+**Como funciona:** cada lista interna representa uma linha. Para acessar um elemento, use matriz[índice da linha][índice da coluna].
+
+## 11. Soma de todos os valores de uma matriz
+
+```python
+matriz = [
+    [1, 2],
+    [3, 4]
+]
+
 soma = 0
 for linha in matriz:
     for valor in linha:
         soma += valor
+
 print("Soma:", soma)
 ```
-O primeiro for percorre as linhas; o segundo percorre os valores de cada linha.
 
-## 10. Classificação de qualidade do ar (exemplo de faixas)
+**Como funciona:** o laço externo percorre as linhas; o interno percorre cada valor da linha. O acumulador soma todos os elementos.
+
+## 12. Diagonal principal de matriz quadrada
+
 ```python
-indice = int(input("Índice: "))
-if indice < 0:
-    print("Índice inválido")
-elif indice <= 50:
-    print("Boa")
-elif indice <= 100:
-    print("Moderada")
-elif indice <= 150:
-    print("Ruim")
-elif indice <= 200:
-    print("Muito ruim")
-else:
-    print("Péssima")
+matriz = [
+    [2, 4, 6],
+    [1, 5, 8],
+    [3, 7, 9]
+]
+
+soma = 0
+for i in range(3):
+    soma += matriz[i][i]
+
+print("Soma da diagonal principal:", soma)
 ```
-As condições são avaliadas de cima para baixo. Depois de uma condição verdadeira, as demais não são executadas.
+
+**Como funciona:** na diagonal principal, o índice da linha é igual ao índice da coluna: [0][0], [1][1], [2][2].
+
+## 13. Arquivo CSV — leitura
+
+```python
+import csv
+
+with open("alunos.csv", newline="", encoding="utf-8") as arquivo:
+    leitor = csv.reader(arquivo)
+    for linha in leitor:
+        print(linha)
+```
+
+**Como funciona:** importa o módulo csv, abre o arquivo, cria um leitor e percorre cada linha. O arquivo deve estar no caminho indicado.
+
+## 14. Arquivo CSV — gravação
+
+```python
+import csv
+
+with open("notas.csv", "w", newline="", encoding="utf-8") as arquivo:
+    escritor = csv.writer(arquivo)
+    escritor.writerow(["Nome", "Nota"])
+    escritor.writerow(["Ana", 8.5])
+    escritor.writerow(["Bruno", 7.0])
+```
+
+**Como funciona:** o modo `w` cria ou substitui o arquivo; `writerow` grava uma linha por vez. Para acrescentar sem apagar o conteúdo, use o modo `a`.
+
+## 15. Tratamento de erro — try e except
+
+```python
+try:
+    numero = int(input("Digite um número inteiro: "))
+    print("Dobro:", numero * 2)
+except ValueError:
+    print("Entrada inválida: digite um número inteiro.")
+```
+
+**Como funciona:** o Python tenta converter a entrada. Se o texto não representar um inteiro, ocorre ValueError e o except trata essa situação.
+
+## 16. Conversão de unidades — fórmula
+
+```python
+metros = float(input("Distância em metros: "))
+pes = metros * 3.28084
+print(f"{metros} metros equivalem a {pes:.2f} pés.")
+```
+
+**Como funciona:** recebe uma medida, aplica o fator de conversão e apresenta o resultado arredondado para duas casas.
+
+## 17. Menu simples — várias opções
+
+```python
+print("1 - Somar")
+print("2 - Subtrair")
+opcao = input("Escolha: ")
+
+a = float(input("Primeiro número: "))
+b = float(input("Segundo número: "))
+
+if opcao == "1":
+    print("Resultado:", a + b)
+elif opcao == "2":
+    print("Resultado:", a - b)
+else:
+    print("Opção inválida.")
+```
+
+**Como funciona:** apresenta opções, recebe a escolha e usa if/elif/else para executar a operação correspondente.
+
+## 18. Ordenar uma lista
+
+```python
+numeros = [8, 2, 5, 1, 9]
+numeros_ordenados = sorted(numeros)
+
+print("Original:", numeros)
+print("Ordenada:", numeros_ordenados)
+```
+
+**Como funciona:** `sorted` devolve uma nova lista ordenada, sem alterar a lista original.
