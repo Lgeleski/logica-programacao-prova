@@ -19,6 +19,7 @@ Material de consulta e revisão para a prova de Lógica de Programação. Os con
 - [Depuração, testes e erros comuns](13-depuracao-e-testes/README.md)
 - [Exemplos explicados passo a passo](14-exercicios-passo-a-passo/README.md)
 - [Folha de consulta rápida](15-referencias-rapidas/README.md)
+- [Exemplos grandes e complexos — sistemas completos, matrizes, estoque e CSV](18-exemplos-complexos/README.md)
 
 ## Etapas
 | Etapa | Conteúdo |
