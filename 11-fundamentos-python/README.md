@@ -67,19 +67,52 @@ F-string permite colocar variáveis entre chaves. `round()` arredonda.
 ## 9. Ordem de execução
 Python executa normalmente de cima para baixo. Primeiro recebe os dados, depois calcula e então mostra o resultado.
 
-## Exercício guiado: calcular área de retângulo
-1. Entradas: largura e altura.
-2. Processamento: área = largura × altura.
-3. Saída: mostrar área.
+## 10. Exemplos básicos completos
+
+### Calcular área de retângulo
 ```python
 largura = float(input("Largura: "))
 altura = float(input("Altura: "))
 area = largura * altura
 print("Área:", area)
 ```
+Recebe largura e altura, multiplica os valores e mostra a área.
 
-## Pratique
-1. Leia dois números e mostre soma, subtração, multiplicação e divisão.
-2. Leia um número e mostre seu dobro e seu quadrado.
-3. Leia preço e quantidade e calcule o total.
-4. Converta metros para pés multiplicando por 3.28084.
+### Calcular dobro e quadrado
+```python
+numero = float(input("Número: "))
+dobro = numero * 2
+quadrado = numero ** 2
+print("Dobro:", dobro)
+print("Quadrado:", quadrado)
+```
+O operador `** 2` eleva o número ao quadrado.
+
+### Calcular valor total de uma compra
+```python
+preco = float(input("Preço unitário: "))
+quantidade = int(input("Quantidade: "))
+total = preco * quantidade
+print(f"Total: R$ {total:.2f}")
+```
+Multiplica o preço pela quantidade e formata o resultado com duas casas decimais.
+
+### Converter metros para pés
+```python
+metros = float(input("Metros: "))
+pes = metros * 3.28084
+print(f"Pés: {pes:.2f}")
+```
+Aplica o fator de conversão 3.28084.
+
+### Calcular circunferência de um círculo
+```python
+raio = float(input("Raio: "))
+pi = 3.141592
+circunferencia = 2 * pi * raio
+area = pi * raio ** 2
+print("Circunferência:", circunferencia)
+print("Área:", area)
+```
+Usa as fórmulas da circunferência e da área do círculo.
+
