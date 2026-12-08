@@ -62,8 +62,41 @@ print("Média:", soma / 4)
 ## Laços aninhados
 Um laço dentro de outro é útil para tabelas e matrizes. Para cada repetição do laço externo, o interno executa todo o seu ciclo.
 
-## Pratique
-1. Mostre os números de 1 a 100.
-2. Some os números pares de 1 a 50.
-3. Leia números até o usuário digitar 0 e conte quantos foram positivos.
-4. Mostre a tabuada de um número.
+## Mais exemplos de repetição
+
+### Contagem regressiva
+```python
+for numero in range(10, 0, -1):
+    print(numero)
+print("Fim!")
+```
+O terceiro argumento do range define o passo; -1 faz a contagem diminuir.
+
+### Somar apenas números pares
+```python
+soma = 0
+for numero in range(1, 11):
+    if numero % 2 == 0:
+        soma += numero
+print("Soma dos pares:", soma)
+```
+O for percorre os números; o if seleciona os pares; o acumulador soma os escolhidos.
+
+### Ler até digitar zero
+```python
+soma = 0
+numero = int(input("Número (0 encerra): "))
+while numero != 0:
+    soma += numero
+    numero = int(input("Número (0 encerra): "))
+print("Soma:", soma)
+```
+O valor é lido antes do while e atualizado dentro dele, permitindo que a condição mude.
+
+### Tabuada com laço
+```python
+n = int(input("Número: "))
+for i in range(1, 11):
+    print(f"{n} x {i} = {n * i}")
+```
+Cada repetição usa um multiplicador diferente.
