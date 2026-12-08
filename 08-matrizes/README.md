@@ -74,7 +74,39 @@ print(principal)
 - Uma matriz com 2 linhas e 3 colunas tem 2 listas internas, cada uma com 3 elementos.
 - Evite criar linhas repetindo a mesma lista, como `[[0] * 3] * 2`, pois as linhas ficam ligadas. Prefira `[[0 for _ in range(3)] for _ in range(2)]`.
 
-## Pratique
-1. Crie uma matriz 3x3 e mostre todos os elementos.
-2. Calcule a soma de cada linha.
-3. Some os elementos da diagonal principal.
+## Mais exemplos de matrizes
+
+### Exibir matriz com índices
+```python
+matriz = [[10, 20], [30, 40]]
+for i in range(2):
+    for j in range(2):
+        print(f"Posição [{i}][{j}] = {matriz[i][j]}")
+```
+O primeiro índice percorre linhas e o segundo percorre colunas.
+
+### Somar cada linha
+```python
+matriz = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+for i in range(len(matriz)):
+    soma_linha = 0
+    for j in range(len(matriz[i])):
+        soma_linha += matriz[i][j]
+    print(f"Soma da linha {i}:", soma_linha)
+```
+O acumulador é reiniciado para cada linha.
+
+### Somar duas matrizes
+```python
+a = [[1, 2], [3, 4]]
+b = [[5, 6], [7, 8]]
+resultado = [[0, 0], [0, 0]]
+
+for i in range(2):
+    for j in range(2):
+        resultado[i][j] = a[i][j] + b[i][j]
+
+for linha in resultado:
+    print(linha)
+```
+Somamos os elementos que ocupam a mesma posição nas duas matrizes.
