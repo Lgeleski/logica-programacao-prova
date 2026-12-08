@@ -67,7 +67,40 @@ for chave, valor in aluno.items():
 | Tupla | Sim | Não | Índice |
 | Dicionário | Mantém ordem de inserção | Sim | Chave |
 
-## Pratique
-1. Crie uma lista com cinco números e mostre a soma e a média.
-2. Crie uma tupla com três cidades e mostre a segunda.
-3. Crie um dicionário para armazenar nome, idade e curso de uma pessoa.
+## Mais exemplos de coleções
+
+### Percorrer lista e calcular total
+```python
+precos = [10.5, 20.0, 7.5]
+total = 0
+for preco in precos:
+    total += preco
+print("Total:", total)
+```
+
+### Filtrar valores de uma lista
+```python
+numeros = [3, 8, 11, 14, 17, 20]
+pares = []
+for numero in numeros:
+    if numero % 2 == 0:
+        pares.append(numero)
+print(pares)
+```
+
+### Tupla de coordenadas
+```python
+ponto = (10, 25)
+x = ponto[0]
+y = ponto[1]
+print("X:", x, "Y:", y)
+```
+A tupla permite consultar os valores, mas não alterar seus elementos.
+
+### Percorrer dicionário
+```python
+produto = {"nome": "Caderno", "preco": 18.9, "estoque": 12}
+for chave, valor in produto.items():
+    print(chave, ":", valor)
+```
+O método items fornece cada chave junto com seu valor.
