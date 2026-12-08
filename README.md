@@ -20,6 +20,8 @@ Material de consulta e revisão para a prova de Lógica de Programação. Os con
 - [Exemplos explicados passo a passo](14-exercicios-passo-a-passo/README.md)
 - [Folha de consulta rápida](15-referencias-rapidas/README.md)
 - [Exemplos grandes e complexos — sistemas completos, matrizes, estoque e CSV](18-exemplos-complexos/README.md)
+- [Aprofundamento avançado — algoritmos, estruturas, recursividade, POO, arquivos e complexidade](19-aprofundamento-avancado/README.md)
+- [Projeto integrado avançado em Python](19-aprofundamento-avancado/sistema_integrado.py)
 
 ## Etapas
 | Etapa | Conteúdo |
