@@ -1,12 +1,12 @@
 # Guia de Estudos — Lógica de Programação
 
-Material de consulta e revisão para a prova de Lógica de Programação. Os conteúdos estão organizados em etapas, do básico ao avançado, com exemplos em Python e exercícios.
+Material de consulta e revisão para a prova de Lógica de Programação. Os conteúdos estão organizados em etapas, do básico ao avançado, com explicações passo a passo e vários exemplos em Python.
 
 ## Como estudar
 1. Siga as etapas na ordem.
-2. Leia a explicação e execute os exemplos.
-3. Tente resolver os exercícios sem olhar a solução.
-4. Revise os erros e pratique novamente.
+2. Leia a explicação e acompanhe os exemplos linha por linha.
+3. Compare os diferentes modelos de código para entender como cada estrutura funciona.
+4. Use os exemplos como referência para montar programas semelhantes.
 
 ## Conteúdo ampliado
 
@@ -17,9 +17,8 @@ Material de consulta e revisão para a prova de Lógica de Programação. Os con
 - [Fundamentos de Python](11-fundamentos-python/README.md)
 - [Algoritmos, pseudocódigo e fluxogramas](12-algoritmos-e-fluxogramas/README.md)
 - [Depuração, testes e erros comuns](13-depuracao-e-testes/README.md)
-- [Exercícios resolvidos passo a passo](14-exercicios-passo-a-passo/README.md)
+- [Exemplos explicados passo a passo](14-exercicios-passo-a-passo/README.md)
 - [Folha de consulta rápida](15-referencias-rapidas/README.md)
-- [Lista extra de prática](16-lista-de-pratica/README.md)
 
 ## Etapas
 | Etapa | Conteúdo |
@@ -33,8 +32,8 @@ Material de consulta e revisão para a prova de Lógica de Programação. Os con
 | [07](07-colecoes/README.md) | Listas, tuplas e dicionários |
 | [08](08-matrizes/README.md) | Matrizes |
 | [09](09-arquivos-csv/README.md) | Arquivos CSV |
-| [10](10-exercicios/README.md) | Exercícios resolvidos |
-| [Exemplos](exemplos-python/) | Códigos para praticar |
+| [10](10-exercicios/README.md) | Vários exemplos completos de programação |
+| [Exemplos](exemplos-python/) | Códigos separados por nome e assunto |
 
 ## Ambiente
 Os exemplos usam Python 3. Salve os códigos em arquivos com extensão `.py` e execute com `python nome_do_arquivo.py`.
