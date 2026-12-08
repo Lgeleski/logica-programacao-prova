@@ -55,7 +55,40 @@ else:
 - Errar a indentação.
 - Colocar condições em ordem inadequada. Exemplo: testar `nota >= 5` antes de `nota >= 7` pode classificar incorretamente uma nota 8.
 
-## Pratique
-1. Leia um número e informe se é positivo, negativo ou zero.
-2. Leia três notas e calcule a média; classifique como aprovado (média >= 7), recuperação (>= 5) ou reprovado.
-3. Leia um ano e informe se é bissexto: divisível por 400, ou divisível por 4 e não por 100.
+## Mais exemplos de condicionais
+
+### Positivo, negativo ou zero
+```python
+numero = float(input("Número: "))
+if numero > 0:
+    print("Positivo")
+elif numero < 0:
+    print("Negativo")
+else:
+    print("Zero")
+```
+As três possibilidades são verificadas em sequência.
+
+### Ano bissexto
+```python
+ano = int(input("Ano: "))
+if ano % 400 == 0 or (ano % 4 == 0 and ano % 100 != 0):
+    print("Bissexto")
+else:
+    print("Não é bissexto")
+```
+O operador `and` combina condições que precisam ser verdadeiras; `or` permite uma alternativa.
+
+### Desconto por valor de compra
+```python
+valor = float(input("Valor da compra: "))
+if valor >= 200:
+    desconto = 0.10
+elif valor >= 100:
+    desconto = 0.05
+else:
+    desconto = 0
+total = valor * (1 - desconto)
+print(f"Total: R$ {total:.2f}")
+```
+A condição mais alta vem primeiro para que o desconto correto seja aplicado.
