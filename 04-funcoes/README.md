@@ -46,7 +46,48 @@ Variáveis criadas dentro de uma função são locais. Em geral, prefira receber
 ## Procedimento e função
 Em alguns materiais, procedimento é uma rotina que executa uma tarefa sem devolver um resultado. Em Python, isso pode ser uma função que não usa `return` explícito (ela retorna `None`).
 
-## Pratique
-1. Crie uma função que receba dois números e retorne o maior.
-2. Crie uma função que receba uma nota e retorne "Aprovado" ou "Reprovado".
-3. Crie uma função que calcule a área de um círculo: `pi * raio ** 2`.
+## Mais exemplos de funções
+
+### Função que calcula média
+```python
+def calcular_media(nota1, nota2):
+    return (nota1 + nota2) / 2
+
+media = calcular_media(8, 6)
+print(media)
+```
+Recebe dois parâmetros e devolve a média.
+
+### Função que classifica nota
+```python
+def classificar_nota(nota):
+    if nota >= 7:
+        return "Aprovado"
+    elif nota >= 5:
+        return "Recuperação"
+    return "Reprovado"
+
+print(classificar_nota(8.5))
+```
+A função pode conter condicionais e retornar textos diferentes.
+
+### Função sem retorno explícito
+```python
+def mostrar_linha():
+    print("--------------------")
+
+mostrar_linha()
+print("Relatório")
+mostrar_linha()
+```
+Ela executa uma ação na tela. Sem return explícito, retorna None.
+
+### Função com parâmetro padrão
+```python
+def saudacao(nome, mensagem="Olá"):
+    print(f"{mensagem}, {nome}!")
+
+saudacao("Ana")
+saudacao("Bruno", "Bom dia")
+```
+Se a mensagem não for informada, usa o valor padrão.
