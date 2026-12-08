@@ -60,5 +60,37 @@ with open("notas.csv", "w", newline="", encoding="utf-8") as arquivo:
 - Valores lidos do CSV são textos; converta para `int` ou `float` antes de calcular.
 - Em alguns programas, o separador é ponto e vírgula (`;`); nesse caso, informe `delimiter=";"`.
 
-## Pratique
-Leia um CSV de notas, calcule a média de cada aluno e mostre o nome e a média.
+## Mais exemplos de CSV
+
+### Ler CSV com cabeçalho como dicionário
+```python
+import csv
+
+with open("alunos.csv", newline="", encoding="utf-8") as arquivo:
+    leitor = csv.DictReader(arquivo)
+    for aluno in leitor:
+        print(aluno["nome"], aluno["nota"])
+```
+DictReader usa o cabeçalho como chave, facilitando o acesso aos campos.
+
+### Gravar linhas em um CSV
+```python
+import csv
+
+with open("saida.csv", "w", newline="", encoding="utf-8") as arquivo:
+    escritor = csv.writer(arquivo)
+    escritor.writerow(["Produto", "Quantidade"])
+    escritor.writerow(["Caneta", 10])
+    escritor.writerow(["Caderno", 5])
+```
+O modo w cria ou substitui o arquivo; writerow grava uma linha.
+
+### Acrescentar sem apagar dados existentes
+```python
+import csv
+
+with open("saida.csv", "a", newline="", encoding="utf-8") as arquivo:
+    escritor = csv.writer(arquivo)
+    escritor.writerow(["Borracha", 8])
+```
+O modo a acrescenta novas linhas ao final.
